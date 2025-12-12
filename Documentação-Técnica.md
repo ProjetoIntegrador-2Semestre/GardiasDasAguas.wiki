@@ -87,3 +87,7 @@ classDiagram
     
     Evento "*" --> "1" Usuario : organizado_por
 ```
+
+# Documetos
+- [Artigo do Projeto](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas/blob/docs/docs/artigo/artigoCientifico.docx)
+- [Relatorios da semana de projetos]()
