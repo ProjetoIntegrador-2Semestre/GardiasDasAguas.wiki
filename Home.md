@@ -18,8 +18,6 @@ Este repositório faz parte do Projeto Integrador do 2º Semestre, com foco em c
 - [Visão Geral](Visão-Geral)
 - [Documentação Técnica](Documentação-Técnica)
 - [Guia de Instalação](Guia-de-Instalação)
-- [Guia de Contribuição](Guia-de-Contribuição)
-- [Roadmap](Roadmap)
 - [Equipe](Equipe)
 
 ---
