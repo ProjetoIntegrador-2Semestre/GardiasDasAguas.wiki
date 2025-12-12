@@ -1,4 +1,4 @@
-# Guardiãs das Águas
+# 🧜‍♀️ Guardiãs das Águas
 
 O projeto **Guardiãs das Águas** tem como propósito promover educação ambiental por meio de conteúdos digitais, materiais educativos e ações voltadas para a conscientização do uso responsável da água.
 
