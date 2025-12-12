@@ -1,13 +1,89 @@
-# Documentação Técnica
+## Diagrama de caso de uso
 
-Esta seção descreve a organização técnica do projeto Guardiãs das Águas.
+![Diagrama de caso de uso](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas//docs/diagramas/casoDeUso.jpg)
 
+## Tecnologias usadas 💻
+
+### FrontEnd
+![image](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![image](https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![image](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+#### Protótipo
+O protótipo do conceito do projeto foi feito pelo Felipe Cutiur usando a ferramenta figma:
+
+![protótipo figma](/docs/imagens/Projeto%20Integrador%202%20–%20Figma.png)
+
+### BackEnd
+![image](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![image](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white) ![image](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=for-the-badge)
+
+#### Diagrama de classes
+Diagrama de Classes que será usado para criar as tabelas do banco de dados PostgreSQL.
+    
 ---
+```mermaid
+classDiagram
+    class Usuario {
+        +Integer Id
+        +String Nome
+        +String Email
+        +String Senha
+        +String Bio
+        +String FotoPerfil
+        +login()
+        +registrar()
+        +recuperarSenha()
+        +editarPerfil()
+    }
 
-## 🛠️ Tecnologias Utilizadas
-- Node.js, Tailwind (Front-end)
-- Figma (Design / Protótipo)
-- Git & GitHub (Controle de versão)
-- Asp.Net, postgresql (Back-end)
+    class Postagem {
+        +Integer Id
+        +String Titulo
+        +String Conteudo
+        +Date DataCriacao
+        +String ImagemCapa
+        +Integer Likes
+        +criar()
+        +editar()
+        +excluir()
+        +compartilhar()
+    }
 
----
+    class Comentario {
+        +Integer Id
+        +String Texto
+        +Date Data
+        +publicar()
+    }
+
+    class Evento {
+        +Integer Id
+        +String Titulo
+        +Date DataHora
+        +String Local
+        +String Descricao
+        +inscrever()
+    }
+
+    class Galeria {
+        +Integer Id
+        +String TituloAlbum
+        +adicionarFoto()
+    }
+
+    class Midia {
+        +Integer Id
+        +String Url
+        +String Tipo
+    }
+
+    %% Relacionamentos
+    Usuario "1" --> "*" Postagem : cria/autor
+    Usuario "1" --> "*" Comentario : escreve
+    Usuario "1" --> "*" Evento : participa
+    
+    Postagem "1" --> "*" Comentario : possui
+    Postagem "1" --> "*" Midia : contem
+    
+    Galeria "1" --> "*" Midia : armazena
+    
+    Evento "*" --> "1" Usuario : organizado_por
+```
