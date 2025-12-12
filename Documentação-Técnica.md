@@ -1,6 +1,6 @@
 ## Diagrama de caso de uso
 
-![Diagrama de caso de uso](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas//docs/diagramas/casoDeUso.jpg)
+![Diagrama de caso de uso](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas/blob/docs/docs/diagramas/casoDeUso.jpg)
 
 ## Tecnologias usadas 💻
 
