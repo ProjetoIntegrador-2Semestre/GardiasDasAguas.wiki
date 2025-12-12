@@ -10,7 +10,7 @@
 #### Protótipo
 O protótipo do conceito do projeto foi feito pelo Felipe Cutiur usando a ferramenta figma:
 
-![protótipo figma](/docs/imagens/Projeto%20Integrador%202%20–%20Figma.png)
+![protótipo figma](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas/blob/docs/docs/imagens/Projeto%20Integrador%202%20%E2%80%93%20Figma.png)
 
 ### BackEnd
 ![image](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![image](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white) ![image](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=for-the-badge)
