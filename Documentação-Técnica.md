@@ -90,4 +90,4 @@ classDiagram
 
 # Documetos
 - [Artigo do Projeto](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas/blob/docs/docs/artigo/artigoCientifico.docx)
-- [Relatorios da semana de projetos]()
+- [Relatorios da semana de projetos](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas/blob/docs/docs/Relatorios/relatorioSemanal.docx)
