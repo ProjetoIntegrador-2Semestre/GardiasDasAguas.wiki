@@ -4,10 +4,10 @@ O **Guardiãs das Águas** é uma iniciativa educacional voltada à conscientiza
 
 ---
 
-## 🧭 Missão
+## Missão
 Promover educação ambiental acessível, dinâmica e digital, com foco em sustentabilidade e preservação da água.
 
-## 🎯 Objetivos
+## Objetivos
 - Criar conteúdos de educação ambiental.
 - Disponibilizar esses conteúdos por meio de uma plataforma digital.
 - Facilitar o aprendizado em escolas e comunidades.
@@ -15,7 +15,7 @@ Promover educação ambiental acessível, dinâmica e digital, com foco em suste
 
 ---
 
-## 🧩 Entregas do Projeto
+## Entregas do Projeto
 - Identidade visual
 - Landing page ou site informativo
 - Materiais pedagógicos (vídeos, cartilhas, posts)
