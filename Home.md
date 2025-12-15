@@ -1,4 +1,4 @@
-# 🧜‍♀️ Guardiãs das Águas
+# Guardiãs das Águas
 
 O projeto **Guardiãs das Águas** tem como propósito promover educação ambiental por meio de conteúdos digitais, materiais educativos e ações voltadas para a conscientização do uso responsável da água.
 
@@ -6,7 +6,7 @@ Este repositório faz parte do Projeto Integrador do 2º Semestre, com foco em c
 
 ---
 
-## 🌱 Objetivos Gerais
+## Objetivos Gerais
 - Facilitar o acesso a conteúdos educacionais sobre água e sustentabilidade.
 - Criar materiais e ferramentas digitais para apoiar professores e estudantes.
 - Promover a preservação dos recursos hídricos.
@@ -14,7 +14,7 @@ Este repositório faz parte do Projeto Integrador do 2º Semestre, com foco em c
 
 ---
 
-## 📂 Seções da Wiki
+## Seções da Wiki
 - [Visão Geral](Visão-Geral)
 - [Documentação Técnica](Documentação-Técnica)
 - [Guia de Instalação](Guia-de-Instalação)
@@ -22,6 +22,6 @@ Este repositório faz parte do Projeto Integrador do 2º Semestre, com foco em c
 
 ---
 
-## 🌐 Repositório
+## Repositório
 Acesse o código-fonte:  
 https://github.com/ProjetoIntegrador-2Semestre/GardiasDasAguas
