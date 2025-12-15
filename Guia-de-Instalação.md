@@ -36,7 +36,6 @@ npm run dev
 Isso ira baixar todas as dependencias do front e rodar em localhost.
 
 
-
 # Back-end
 
 ## Criar o Banco de Dados
@@ -63,17 +62,17 @@ Configurar String de Conexão
 
 # Configuração do Backend
 
-## Navegar até a pasta do backend
+Navegar até a pasta do backend
 
 ```
 cd backend-gda/BackEndAPI
 ```
 
-## Restaurar dependências
+Restaurar dependências
 
-``
+```
 dotnet restore
-``
+```
 
 Aplicar Migrations (Criar tabelas no banco)
 
