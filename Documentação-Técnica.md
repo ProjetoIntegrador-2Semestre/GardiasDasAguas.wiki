@@ -1,3 +1,14 @@
+# Requisitos funcionais
+- Registrar e apresentar informações do projeto em uma interface web.
+
+- Divulgar conteúdo educativo sobre educação ambiental para a comunidade e escolas.
+
+- Permitir acesso público a materiais educativos (textos, imagens, vídeos).
+
+- Gerenciar usuários (ex.: administradores que postam novos conteúdos).
+
+- Exibir eventos, notícias e atualizações relacionadas às atividades ambientais.
+
 # Diagrama de caso de uso
 
 ![Diagrama de caso de uso](https://github.com/ProjetoIntegrador-2Semestre/Guardi-sDas-guas/blob/docs/docs/diagramas/casoDeUso.jpg)
